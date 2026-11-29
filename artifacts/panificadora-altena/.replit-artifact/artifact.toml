@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Panificadora La Alteña Gourmet"
+description = "Sitio web cálido y adaptable para la panadería artesanal Panificadora La Alteña Gourmet de Tepatitlán de Morelos, con presentación, catálogo editable sin precios y espacio listo para reseñas reales."
+version = "1.0.0"
+id = "artifacts/panificadora-altena"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18767
+
+[services.development]
+run = "pnpm --filter @workspace/panificadora-altena run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/panificadora-altena", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/panificadora-altena/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18767"
+BASE_PATH = "/"
