@@ -1,5 +1,11 @@
-import sweetBreadPhoto from '../../../../attached_assets/generated_images/altena-pan-dulce.jpg';
-import savoryBreadPhoto from '../../../../attached_assets/generated_images/altena-pan-salado.jpg';
+import cuernito from '../../../../attached_assets/generated_images/Cuernito.jpg';
+import galletas from '../../../../attached_assets/generated_images/galletas.jpg';
+import gelatinaYogurt from '../../../../attached_assets/generated_images/gelatina_yogurt.jpg';
+import ninoEnvuelto from '../../../../attached_assets/generated_images/nino_envuelto.jpg';
+import panSalado from '../../../../attached_assets/generated_images/pan_salado.jpg';
+import pinguino from '../../../../attached_assets/generated_images/pinguino.jpg';
+import roscaDeReyes from '../../../../attached_assets/generated_images/roscadereyes';
+import trenzas from '../../../../attached_assets/generated_images/trenzas.jpg';
 
 export const menuCategories = [
   'Pan dulce',
@@ -23,44 +29,68 @@ export type MenuEntry = {
 // Catálogo de ejemplos genéricos editables. No implica disponibilidad ni oferta confirmada.
 export const bakeryMenu: MenuEntry[] = [
   {
-    id: 'sample-dulce',
-    name: 'Ejemplo editable de pan dulce',
+    id: 'cuernito',
+    name: 'Cuernitos rellenos de cajeta y chocolate',
     category: 'Pan dulce',
-    image: sweetBreadPhoto,
-    imageAlt: 'Ejemplo visual de piezas de pan dulce sobre una mesa clara',
-    description: 'Este texto es una muestra genérica y puede sustituirse por información confirmada por la panadería.',
+    image: cuernito,
+    imageAlt: 'Cuernitos La Alteña',
+    description: 'Ricos cuernitos rellenos completamente de cajeta y chocolate, con pan suave hecho de manera tradicional.',
   },
   {
-    id: 'sample-tradicional',
-    name: 'Ejemplo editable de pan tradicional',
-    category: 'Pan tradicional',
-    image: sweetBreadPhoto,
-    imageAlt: 'Ejemplo visual de pan horneado artesanal',
-    description: 'Descripción de ejemplo editable; consulta directamente sobre los productos disponibles.',
+    id: 'galletas',
+    name: 'Galletas chocolate',
+    category: 'Pan dulce',
+    image: galletas,
+    imageAlt: 'Galletas de chocolate',
+    description: 'Exquisitas Galletas de 15cm de diámetro con chispas de chocolate.',
   },
   {
-    id: 'sample-salado',
-    name: 'Ejemplo editable de pan salado',
-    category: 'Pan salado',
-    image: savoryBreadPhoto,
-    imageAlt: 'Ejemplo visual de pan salado rústico en una canasta',
-    description: 'Descripción ilustrativa, no representa un producto confirmado por la panadería.',
-  },
-  {
-    id: 'sample-reposteria',
-    name: 'Ejemplo editable de repostería',
+    id: 'gelatina_yogurt',
+    name: 'Gelatina de Yogurt',
     category: 'Pasteles y repostería',
-    image: sweetBreadPhoto,
-    imageAlt: 'Ejemplo visual de repostería de panadería',
-    description: 'Contenido de muestra que puede actualizarse o eliminarse cuando haya información real.',
+    image: gelatinaYogurt,
+    imageAlt: 'Gelatina de Yogurt',
+    description: 'Increíble Gelatina hecha con yogurt con frutas y chocolate.',
   },
   {
-    id: 'sample-especialidad',
-    name: 'Ejemplo editable de especialidad',
+    id: 'nino_envuelto',
+    name: 'Niño Envuelto',
+    category: 'Pan tradicional',
+    image: ninoEnvuelto,
+    imageAlt: 'Niño envuelto',
+    description: 'Esplendoroso rol envuelto con relleno a elección y glaseado.',
+  },
+  {
+    id: 'pan_salado',
+    name: 'Pan Salado',
+    category: 'Pan salado',
+    image: panSalado,
+    imageAlt: 'pan salado',
+    description: 'Delicioso pan artesanal salado, incluyendo desde bolillos hasta bisquets y panes para panini.',
+  },
+  {
+    id: 'pinguino',
+    name: 'Pingúinos',
+    category: 'Pan dulce',
+    image: pinguino,
+    imageAlt: 'pinguino',
+    description: 'Apetitosos Pingúinos de sabor chocolate con relleno y glaseado.',
+  },
+  {
+    id: 'roscadereyes',
+    name: 'Rosca de Reyes',
+    category: 'Pan tradicional',
+    image: roscaDeReyes,
+    imageAlt: 'rosca de reyes',
+    description: 'Sabrosa rosca de reyes con relleno de cajeta o chocolate para toda la familia.',
+  },
+  {
+    id: 'trenzas',
+    name: 'Trenzas',
     category: 'Especialidades',
-    image: savoryBreadPhoto,
-    imageAlt: 'Ejemplo visual de pan horneado en tonos dorados',
-    description: 'Ejemplo genérico editable. Verifica directamente con el establecimiento qué ofrece.',
+    image: trenzas,
+    imageAlt: 'trenzas',
+    description: 'Ricas trenzas glaseadas con relleno de varios sabores frutales, especialidad de la alteña.',
   },
 ];
 
@@ -72,4 +102,29 @@ export type CustomerReview = {
 };
 
 // Mantener vacío hasta contar con reseñas reales y autorización para publicarlas.
-export const customerReviews: CustomerReview[] = [];
+export const customerReviews: CustomerReview[] = [
+  {
+    customerName: "Esme Lara",
+    date: "07/26",
+    rating:5,
+    text: "Delicioso el pan de aquí! Amé el pan relleno de queso crema y mermelada de zarzamora, volveré a Tepa para comprar más",
+  },
+  {
+    customerName: "Jorge Anaya",
+    date: "10/2026",
+    rating:3,
+    text: "El lugar esta lindo, en cuanto precio calidad me parece un poco sobrevalorada. precios de Guadalajara y aún falta mayor calidad y bastante presentación. el pan es rico nada espectacular. buena experiencia",
+  },
+  {
+    customerName: "Rosalinda de Lara",
+    date: "11/2026",
+    rating:5,
+    text: "Me encanta su panadería, tienen mucha variedad, es de buena calidad el pan, hay que ir temprano porque se les acaba. Lo único es que de repente cuesta trabajo encontrar estacionamiento.",
+  },
+  {
+    customerName: "Ana Alcantar",
+    date: "08/2026",
+    rating:5,
+    text: "Muy delicioso el pan que venden ahí. Y todo limpio y muy buen servicio. Nos encanta comprar pan cada vez que visitamos Tepatitlán.",
+  },
+];
