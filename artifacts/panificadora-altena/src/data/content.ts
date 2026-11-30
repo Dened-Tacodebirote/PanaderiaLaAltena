@@ -4,7 +4,7 @@ import gelatinaYogurt from '../../../../attached_assets/generated_images/gelatin
 import ninoEnvuelto from '../../../../attached_assets/generated_images/nino_envuelto.jpg';
 import panSalado from '../../../../attached_assets/generated_images/pan_salado.jpg';
 import pinguino from '../../../../attached_assets/generated_images/pinguino.jpg';
-import roscaDeReyes from '../../../../attached_assets/generated_images/roscadereyes';
+import roscaDeReyes from '../../../../attached_assets/generated_images/roscadereyes.jpg';
 import trenzas from '../../../../attached_assets/generated_images/trenzas.jpg';
 
 export const menuCategories = [
