@@ -13,7 +13,8 @@ export function SiteFooter() {
         </nav>
         <div className="flex flex-col gap-1 text-[10px]">
           <p className="hover:text-white" data-testid="link-footer-address">Zeus Emanuel Gutiérrez Cobian</p>
-          <p className="hover:text-white" data-testid="link-footer-phone">Desarrollo de Aplicaciones Web en la Nube</p>
+          <p className="hover:text-white" data-testid="link-footer-phone">Desarrollo de Aplicaciones Web en la Nube, 2026B</p>
+          <img src="PanaderiaLaAltena\attached_assets\generated_images\Escudo_CUCEI.svg" alt="logo_cucei" width="10" height="10"></img>
         </div>
       </div>
     </footer>

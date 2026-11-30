@@ -105,7 +105,7 @@ export type CustomerReview = {
 export const customerReviews: CustomerReview[] = [
   {
     customerName: "Esme Lara",
-    date: "07/26",
+    date: "07/2026",
     rating:5,
     text: "Delicioso el pan de aquí! Amé el pan relleno de queso crema y mermelada de zarzamora, volveré a Tepa para comprar más",
   },
